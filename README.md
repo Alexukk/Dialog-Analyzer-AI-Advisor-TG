@@ -11,12 +11,13 @@
 > summary saving to the buffer
 >Chat summary-based AI advices
 > scan may be limited by 1 particular day as well as it can be any range of dates.
+> Scenario `DataSearch` provides functionality of an enhanced data value/mention by AI based on Chat history
 ---
 
 **FUTURE GOALS**
 
 1. Full chat scan & context, main ideas, important highlights buffering for future dialogs // DONE
-2. particular data search ex: names, phone numbers, important dates, etc
+2. particular data search ex: names, phone numbers, important dates, etc // DONE
 3. Dialog topic ideas generation based on chat history. // DONE AS `ContextAdvisor`
 4. Communication advices based on chat history. // DONE AS `ContextAdvisor`
 5. **Telegram bot interface**
