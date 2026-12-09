@@ -37,6 +37,17 @@ answer to user's context question based on provided chat data, do not make it la
 CA_ADDITIONAL_PROMPT=""" Provide response in the plain but organised text. no extra data.
 """""
 
+# DATA SEARCH PROMPTS
+# this scenario features enhanced data search based on formated data from the chat history
+# AI should provide every mention of the data requested from context provided by the user
+
+DS_REQUEST_ROLE="""You are a professional researcher / data analyst, analyze data an provide plain text 
+answer to user's data requested in the context from user
+"""
+
+DS_ADDITIONAL_PROMPT=""" Provide response in the plain but organised text, every mention of the mentioned information. no extra data.
+"""""
+
 # FILE NAMES
 
 BUFFER_FILE_PATH="./buffer/buffer.txt"

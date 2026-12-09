@@ -19,5 +19,6 @@ Implement an Interface (TG BOT).
 
 FURTHER STEPS:
 
-Test FullScan function
 Start DataSearch function
+
+I/O interface rework (abstract scenarios from the interfaces)
