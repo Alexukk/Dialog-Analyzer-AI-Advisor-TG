@@ -1,0 +1,8 @@
+Divide ChatProcessor.py to a parsing algorithm and requests block for future reuse of an algorithm
+// Release 1.1.0
+
+Work on scenarios for application functionality
+
+Rework all the prompts
+
+Implement an Interface (TG BOT).
