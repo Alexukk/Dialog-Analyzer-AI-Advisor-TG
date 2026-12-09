@@ -1,4 +1,3 @@
-from groq import Groq
 from dotenv import load_dotenv
 import os
 import config
@@ -8,8 +7,6 @@ load_dotenv()
 
 
 def send_request(data, prompt, role, contx):
-    from openrouter import OpenRouter
-    import os
 
     with OpenRouter(api_key=os.getenv("OPENROUTER_API_KEY")) as client:
         response = client.responses.send(

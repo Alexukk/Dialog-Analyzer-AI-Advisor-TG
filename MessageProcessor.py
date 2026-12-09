@@ -1,8 +1,4 @@
-import requests_handler
-import utils
-import config
 import Algorithm
-
 
 def process_chat_history(messages: list[Algorithm.Message], request_role, partial_request_role):
     text = ""
