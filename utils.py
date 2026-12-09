@@ -24,3 +24,11 @@ def summary_reader():
     except Exception as e:
         print(e)
         return "Messages lost"
+
+def context_save(file_name, data):
+    try:
+        with open(file_name, "w", encoding="utf-8") as summary:
+            summary.write(str(data))
+
+    except Exception as e:
+        print(e)

@@ -6,14 +6,7 @@ import config
 load_dotenv()
 
 
-
-def check_availability():
-    pass
-
-
-def send_request(data, prompt, contx):
-    check_availability()
-
+def send_request(data, prompt, role,contx):
     client = Groq(
         api_key=os.getenv("GROQ_API_KEY"),
     )
@@ -23,7 +16,7 @@ def send_request(data, prompt, contx):
         messages=[
             {
                 "role": "system",
-                "content": F"{config.REQUEST_ROLE} \n CONTEXT FROM USER: {contx}",
+                "content": F"{role} \n CONTEXT FROM USER: {contx}",
             },
             {
                 "role": "user",
@@ -39,7 +32,7 @@ def send_request(data, prompt, contx):
     return result
 
 
-def partial_request(data):
+def partial_request(data, request_role, partial_request_role):
     client = Groq(
         api_key=os.getenv("GROQ_API_KEY"),
     )
@@ -49,11 +42,11 @@ def partial_request(data):
         messages=[
             {
                 "role": "system",
-                "content": config.REQUEST_ROLE,
+                "content": request_role,
             },
             {
                 "role": "user",
-                "content": f"{data} {config.PARTIAL_REQUEST_SPECIFICATIONS}",
+                "content": f"{data} {partial_request_role}",
             }
         ],
         max_tokens=8192,

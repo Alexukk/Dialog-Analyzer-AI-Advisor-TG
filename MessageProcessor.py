@@ -4,7 +4,7 @@ import config
 import Algorithm
 
 
-def process_chat_history(messages: list[Algorithm.Message], ):
+def process_chat_history(messages: list[Algorithm.Message], request_role, partial_request_role):
     text = ""
     i = 0
     j = 1
@@ -15,7 +15,7 @@ def process_chat_history(messages: list[Algorithm.Message], ):
             try:
                 if config.ENHANCED_LOGGING:
                     print("SENDING REQUEST №" + str(j) + "\n")
-                ans = requests_handler.partial_request(text)
+                ans = requests_handler.partial_request(text, request_role, partial_request_role)
                 utils.summary_buffer(ans)
                 if config.ENHANCED_LOGGING:
                     print("REQUEST №" + str(j) + " COMPLETED\n")
@@ -23,5 +23,5 @@ def process_chat_history(messages: list[Algorithm.Message], ):
             except Exception as e:
                 print(e)
                 continue
-            if config.ENHANCED_LOGGING:
-                print("\n")
+            text = ""
+            i = 0
