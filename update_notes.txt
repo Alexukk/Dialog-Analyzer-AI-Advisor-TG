@@ -3,9 +3,11 @@ Divide ChatProcessor.py to a parsing algorithm and requests block for future reu
 
 Work on scenarios for application functionality
 1. Full chat scanning and key ideas caching // DONE
-2. Data search through the chat history
-3. Advisor based on chat context
-// Release 1.2.*-(BETA)
+// Release 1.2.0-(BETA)
+2. Advisor based on chat context // DONE
+// Release 1.3.0-(BETA)
+3. Data search through the chat history
+// Release 1.4.*-(BETA)
 
 
 Rework all the prompts

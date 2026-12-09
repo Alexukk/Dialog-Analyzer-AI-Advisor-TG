@@ -1,6 +1,6 @@
 import Algorithm
 
-def process_chat_history(messages: list[Algorithm.Message], request_role, partial_request_role):
+def process_chat_history(messages: list[Algorithm.Message]):
     text = ""
     for msg in messages:
         text += (f"[{msg.id}] {msg.name}: {msg.text} ({msg.time})"

@@ -26,5 +26,4 @@ def send_request(data, prompt, role, contx):
         if not text:
             # A completed response can still carry no text. Handle it instead of showing a blank.
             raise RuntimeError(f"Empty reply (response {response.id})")
-        print(text)
     return text
