@@ -1,8 +1,15 @@
-Divide ChatProcessor.py to a parsing algorithm and requests block for future reuse of an algorithm
-// Release 1.1.0
+Divide ChatProcessor.py to a parsing algorithm and requests block for future reuse of an algorithm // DONE
+// Release 1.1.1 // DONE
 
 Work on scenarios for application functionality
+1. Full chat scanning and key ideas caching
+2. Data search through the chat history
+3. Advice
+// Release 1.2.*-(BETA)
+
 
 Rework all the prompts
+// Release 1.3.*-(ALPHA)
 
 Implement an Interface (TG BOT).
+// Release 2.0.0
