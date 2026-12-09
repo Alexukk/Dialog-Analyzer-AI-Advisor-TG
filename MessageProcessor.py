@@ -13,13 +13,15 @@ def process_chat_history(messages: list[Algorithm.Message], ):
         i += 1
         if i >= config.MESSAGES_PER_REQUEST or msg == messages[-1]:
             try:
-                print("SENDING REQUEST №" + str(j) + "\n")
+                if config.ENHANCED_LOGGING:
+                    print("SENDING REQUEST №" + str(j) + "\n")
                 ans = requests_handler.partial_request(text)
                 utils.summary_buffer(ans)
-                print("REQUEST №" + str(j) + " COMPLETED\n")
+                if config.ENHANCED_LOGGING:
+                    print("REQUEST №" + str(j) + " COMPLETED\n")
                 j += 1
             except Exception as e:
                 print(e)
                 continue
-            text = ""
-            i = 0
+            if config.ENHANCED_LOGGING:
+                print("\n")

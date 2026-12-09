@@ -8,7 +8,6 @@ import MessageProcessor
 
 def main(file_path, start_date, end_date, context):
     messages = Algorithm.parse_history(file_path, start_date, end_date)
-    print("\n")
 
     MessageProcessor.process_chat_history(messages)
 
