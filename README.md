@@ -2,10 +2,10 @@
 
 1. Telegram chat history parsing algorithm
 2. Filtration by date/period
-3. divided requests to API to prevent reaching token limits
+3. Single API request
 4. Central configuration file
 5. input interface (Console application)
-6. data buffering (`./buffer/buffer.txt`)
+6. Compressed data from the `FullScan` is stored in `/buffer/full_scan_context`
 
 >Application supports analysis of chat's history
 > summary saving to the buffer

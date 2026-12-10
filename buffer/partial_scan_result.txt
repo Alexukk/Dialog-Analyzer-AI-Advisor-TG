@@ -1,0 +1,1 @@
+This file is required for correct work of the `PratialChatScan.py`

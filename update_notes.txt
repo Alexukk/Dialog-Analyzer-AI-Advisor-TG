@@ -8,10 +8,11 @@ Work on scenarios for application functionality
 // Release 1.3.0-(BETA)
 3. Data search through the chat history // DONE
 // Release 1.4.0-(BETA)
-
+4. Partial chat scan (date - date) // DONE
+// Release 1.5.0-(BETA)
 
 Rework all the prompts
-// Release 1.5.0-(ALPHA)
+// Release 1.6.0-(ALPHA)
 
 Implement an Interface (TG BOT).
 // Release 2.0.0
@@ -19,5 +20,4 @@ Implement an Interface (TG BOT).
 
 FURTHER STEPS:
 
-
-I/O interface rework (abstract scenarios from the interfaces)
+I/O interface rework (abstract scenarios from the I/O via interfaces)

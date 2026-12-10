@@ -48,12 +48,23 @@ answer to user's data requested in the context from user
 DS_ADDITIONAL_PROMPT=""" Provide response in the plain but organised text, every mention of the mentioned information. no extra data.
 """""
 
+
+# PARTIAL CHAT SCAN PROMPTS
+# Same as full chat scan just more accurate data extraction and answers
+
+PS_REQUEST_ROLE="""You are a professional data analyst, analyze data an provide plain text 
+answer to user's data requested in the context from user
+"""
+
+PS_ADDITIONAL_PROMPT=""" Provide response in the plain but organised text, every mention of the mentioned information. no extra data.
+"""""
+
 # FILE NAMES
 
 BUFFER_FILE_PATH="./buffer/buffer.txt"
 MESSAGES_FILE_PATH="messages/result.json"
 CONTEXT_BUFFER_FILE_PATH="./buffer/full_scan_context.txt"
-
+PARTIAL_SCAN_FILE_PATH="./buffer/partial_scan_result.txt"
 # LOGGING CONFIG
 
 
