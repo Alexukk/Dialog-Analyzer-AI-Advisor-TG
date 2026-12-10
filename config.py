@@ -1,17 +1,10 @@
-# GENERAL VALUES
+# INTERFACE
+from enum import Enum
 
-MESSAGES_PER_REQUEST=100 # necessary to divide
+INTERFACE="CLI" # CLI | TELEGRAM
 
 
 # PROMPTS AND TEXTS
-
-# MAIN TEST PROMPTS
-ADDITIONAL_PROMPT="""Based on this chat history give me 10
-                  ideas for next topics to discuss. my name is **Alexandrescu**"""
-
-REQUEST_ROLE="""Ты опытный аналитик. Анализируй предоставленные данные и отвечай строго по задаче. 
-                пиши коротко без разметки в формате удобного списка для мессенджера"""
-
 
 # FULL SCAN PROMPTS
 # this scenario features informative and big responses we need to get as many data as possible

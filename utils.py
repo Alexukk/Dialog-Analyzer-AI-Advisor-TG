@@ -1,12 +1,4 @@
-import config
 import os
-
-def request_init_data():
-    date = input("Please enter initial date (type mm-dd): ")
-    date2 = input("Please enter end date (use - to skip): ")
-    context = input("Please enter context for more accuracy (use - to skip): ")
-    return date, date2, context
-
 
 def context_save(file_name, data):
     try:

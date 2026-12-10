@@ -17,6 +17,7 @@ def scan(file_path, context):
         print("Full Scan response received, saving into the buffer.") if config.ENHANCED_LOGGING else None
         utils.context_save(config.CONTEXT_BUFFER_FILE_PATH, answer)
         print("Full response saved into a file.") if config.CONTEXT_BUFFER_FILE_PATH else None
+        return answer
     except Exception as e:
-        print(e)
+        return e
 

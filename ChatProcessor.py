@@ -4,7 +4,7 @@ import config
 import Algorithm
 import MessageProcessor
 
-# playground
+# LEGACY CODE | NO LONGER USED
 
 def main(file_path, start_date, end_date, context):
     messages = Algorithm.parse_history(file_path, start_date, end_date)
