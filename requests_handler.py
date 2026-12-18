@@ -1,6 +1,6 @@
 from dotenv import load_dotenv
 import os
-import config
+from datetime import datetime
 from openrouter import OpenRouter
 
 load_dotenv()
@@ -11,7 +11,7 @@ def send_request(data, prompt, role, contx):
     with OpenRouter(api_key=os.getenv("OPENROUTER_API_KEY")) as client:
         response = client.responses.send(
             model="meta-llama/llama-3.3-70b-instruct",
-            input=f"Role: {role} \n CONTEXT FROM USER: {contx}. Chat data: {data}. prompt: {prompt}",
+            input=f"Role: {role} \n CONTEXT FROM USER: {contx}. Chat data: {data}. prompt: {prompt}, current date: {datetime.now()}",
         )
 
         if response.status != "completed":
